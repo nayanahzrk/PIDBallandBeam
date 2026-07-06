@@ -27,11 +27,5 @@ A real-time **Ball and Beam Balancing System** implemented using an **ESP32**, a
 
 The distance sensor measures the ball's position, which is compared with a desired setpoint. A PID controller calculates the required correction, and the servo motor adjusts the beam angle to minimize the position error, maintaining the ball at the target location.
 
-## Applications
-
-* Control Systems Education
-* Embedded Systems
-* Robotics and Mechatronics
-* PID Controller Demonstration
 
 
